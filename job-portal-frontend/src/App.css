@@ -1,0 +1,14 @@
+.navbar{
+    background: linear-gradient(135deg, #667eea,#764ba2);
+    height: 80px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    
+}
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+}
